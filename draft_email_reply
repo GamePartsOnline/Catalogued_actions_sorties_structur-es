@@ -1,0 +1,11 @@
+{
+  "$schema": "[http://json-schema.org/draft-07/schema#](http://json-schema.org/draft-07/schema#)",
+  "type": "object",
+  "properties": {
+    "recipient": { "type": "string" },
+    "subject": { "type": "string" },
+    "body": { "type": "string" },
+    "status": { "type": "string", "enum": ["draft_pending", "approved"] }
+  },
+  "required": ["recipient", "subject", "body", "status"]
+}

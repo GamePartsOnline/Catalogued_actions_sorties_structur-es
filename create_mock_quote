@@ -1,0 +1,20 @@
+{
+  "$schema": "[http://json-schema.org/draft-07/schema#](http://json-schema.org/draft-07/schema#)",
+  "type": "object",
+  "properties": {
+    "client_name": { "type": "string" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "description": { "type": "string" },
+          "amount": { "type": "number" }
+        }
+      }
+    },
+    "total_fictional_amount": { "type": "number" },
+    "status": { "type": "string" }
+  },
+  "required": ["client_name", "items", "total_fictional_amount", "status"]
+}
